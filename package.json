@@ -1,0 +1,15 @@
+{
+  "name": "bybit-radar",
+  "version": "1.0.0",
+  "type": "module"
+}
+```
+
+### Шаг 2: Структура должна быть:
+```
+bybit-radar/
+├── package.json    ← ДОБАВЬ!
+├── index.html
+├── vercel.json
+└── api/
+    └── bybit.js    ← Твой файл здесь
